@@ -1,0 +1,18 @@
+# Datasets (too large for GitHub - see README for source)
+Original_Dataset/
+Cleaned_Dataset/
+*.csv
+*.parquet
+
+# Local database created by the app
+SmartIssue/database/*.db
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# Working files
+*.xlsx
