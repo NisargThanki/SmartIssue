@@ -16,3 +16,7 @@ venv/
 
 # Working files
 *.xlsx
+
+# Windows system files and course brief (not my work)
+desktop.ini
+NLP1_ProjectDescription.pdf
