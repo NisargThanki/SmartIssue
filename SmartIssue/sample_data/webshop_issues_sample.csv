@@ -1,0 +1,136 @@
+issue_summary,details,severity,reporter
+Email confirmation delayed by several minutes,Noticed in staging and production. Reported via support.,P2-Major,support
+Payment gateway timeout blocks orders,Security risk; needs immediate fix. Found in QA.,P1-Critical,support
+Typo on the about page,"Cosmetic issue, low impact. Seen on Safari.",P3-Minor,support
+Footer link colour slightly off brand,Small text change requested by marketing. Seen on Safari.,P3-Minor,support
+Rename 'Submit' button to 'Save',Nice to have improvement. Seen on Chrome.,P3-Minor,support
+Password reset emails expose tokens in URL,Reported by many customers; no workaround. ,P1-Critical,support
+Filter by price resets when changing page,Happens intermittently on certain browsers. Found in QA.,P2-Major,support
+Filter by price resets when changing page,Some users affected; workaround exists. Reported via support.,P2-Major,support
+Orders not saved after payment,Reported by many customers; no workaround. Found in QA.,P1-Critical,support
+Improve wording of empty cart message,Small text change requested by marketing. Seen on Safari.,P3-Minor,support
+Image upload fails for PNG over 5 MB,Happens intermittently on certain browsers. Reported via support.,P2-Major,support
+Cart total rounding wrong for some currencies,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Email confirmation delayed by several minutes,Noticed in staging and production. ,P2-Major,support
+Checkout fails with 500 error for all customers,Security risk; needs immediate fix. Seen on Safari.,P1-Critical,support
+Search results slow on product listing,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Rename 'Submit' button to 'Save',Small text change requested by marketing. Seen on Safari.,P3-Minor,support
+Typo on the about page,Nice to have improvement. ,P3-Minor,support
+Email confirmation delayed by several minutes,Some users affected; workaround exists. Reported via support.,P2-Major,support
+Site down: homepage returns 502,Affects all users in production. Revenue impact. Seen on Chrome.,P1-Critical,support
+Password reset emails expose tokens in URL,Security risk; needs immediate fix. Found in QA.,P1-Critical,support
+Typo on the about page,"Cosmetic issue, low impact. Seen on Safari.",P3-Minor,support
+Payment gateway timeout blocks orders,Reported by many customers; no workaround. Seen on Chrome.,P1-Critical,support
+Site down: homepage returns 502,Reported by many customers; no workaround. Found in QA.,P1-Critical,support
+Rename 'Submit' button to 'Save',Small text change requested by marketing. Seen on Safari.,P3-Minor,support
+Typo on the about page,Nice to have improvement. Seen on Safari.,P3-Minor,support
+Profile page shows wrong time zone,Happens intermittently on certain browsers. Found in QA.,P2-Major,support
+Image upload fails for PNG over 5 MB,Some users affected; workaround exists. Reported via support.,P2-Major,support
+Checkout fails with 500 error for all customers,Affects all users in production. Revenue impact. Found in QA.,P1-Critical,support
+Image upload fails for PNG over 5 MB,Some users affected; workaround exists. Reported via support.,P2-Major,support
+Cart total rounding wrong for some currencies,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Typo on the about page,"Cosmetic issue, low impact. ",P3-Minor,support
+Mobile menu does not close after tapping link,Some users affected; workaround exists. ,P2-Major,support
+Filter by price resets when changing page,Noticed in staging and production. Seen on Safari.,P2-Major,support
+Cart total rounding wrong for some currencies,Some users affected; workaround exists. ,P2-Major,support
+Payment gateway timeout blocks orders,Security risk; needs immediate fix. Reported via support.,P1-Critical,support
+Email confirmation delayed by several minutes,Noticed in staging and production. Seen on Safari.,P2-Major,support
+Payment gateway timeout blocks orders,Security risk; needs immediate fix. Reported via support.,P1-Critical,support
+Footer link colour slightly off brand,Small text change requested by marketing. Seen on Chrome.,P3-Minor,support
+Email confirmation delayed by several minutes,Some users affected; workaround exists. ,P2-Major,support
+Email confirmation delayed by several minutes,Some users affected; workaround exists. ,P2-Major,support
+Coupon code not applied when cart updated,Some users affected; workaround exists. ,P2-Major,support
+Password reset emails expose tokens in URL,Security risk; needs immediate fix. Seen on Chrome.,P1-Critical,support
+Image upload fails for PNG over 5 MB,Some users affected; workaround exists. Seen on Safari.,P2-Major,support
+Payment gateway timeout blocks orders,Security risk; needs immediate fix. ,P1-Critical,support
+Update copyright year in footer,Nice to have improvement. ,P3-Minor,support
+Customer data visible to other accounts,Security risk; needs immediate fix. Found in QA.,P1-Critical,support
+Cart total rounding wrong for some currencies,Noticed in staging and production. Reported via support.,P2-Major,support
+Footer link colour slightly off brand,Nice to have improvement. Found in QA.,P3-Minor,support
+Search results slow on product listing,Happens intermittently on certain browsers. Reported via support.,P2-Major,support
+Align icons on settings page,Nice to have improvement. Reported via support.,P3-Minor,support
+Email confirmation delayed by several minutes,Happens intermittently on certain browsers. Reported via support.,P2-Major,support
+Customer data visible to other accounts,Reported by many customers; no workaround. Seen on Safari.,P1-Critical,support
+Update copyright year in footer,Nice to have improvement. ,P3-Minor,support
+Checkout fails with 500 error for all customers,Security risk; needs immediate fix. Reported via support.,P1-Critical,support
+Mobile menu does not close after tapping link,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Email confirmation delayed by several minutes,Noticed in staging and production. Seen on Chrome.,P2-Major,support
+Database connection pool exhausted in production,Affects all users in production. Revenue impact. Found in QA.,P1-Critical,support
+Rename 'Submit' button to 'Save',Small text change requested by marketing. Reported via support.,P3-Minor,support
+Search results slow on product listing,Happens intermittently on certain browsers. Found in QA.,P2-Major,support
+Mobile menu does not close after tapping link,Happens intermittently on certain browsers. Seen on Safari.,P2-Major,support
+Update copyright year in footer,Small text change requested by marketing. ,P3-Minor,support
+Add tooltip to export button,Small text change requested by marketing. ,P3-Minor,support
+Site down: homepage returns 502,Reported by many customers; no workaround. ,P1-Critical,support
+Password reset emails expose tokens in URL,Reported by many customers; no workaround. Found in QA.,P1-Critical,support
+Search results slow on product listing,Some users affected; workaround exists. Seen on Chrome.,P2-Major,support
+Site down: homepage returns 502,Reported by many customers; no workaround. Seen on Safari.,P1-Critical,support
+Footer link colour slightly off brand,Nice to have improvement. Found in QA.,P3-Minor,support
+Rename 'Submit' button to 'Save',Small text change requested by marketing. Seen on Chrome.,P3-Minor,support
+Password reset emails expose tokens in URL,Affects all users in production. Revenue impact. Seen on Safari.,P1-Critical,support
+"Login broken after deploy, users locked out",Reported by many customers; no workaround. Seen on Safari.,P1-Critical,support
+Rename 'Submit' button to 'Save',Nice to have improvement. Seen on Chrome.,P3-Minor,support
+Payment gateway timeout blocks orders,Security risk; needs immediate fix. Found in QA.,P1-Critical,support
+Improve wording of empty cart message,"Cosmetic issue, low impact. Seen on Chrome.",P3-Minor,support
+Site down: homepage returns 502,Affects all users in production. Revenue impact. Seen on Safari.,P1-Critical,support
+"Login broken after deploy, users locked out",Affects all users in production. Revenue impact. ,P1-Critical,support
+Payment gateway timeout blocks orders,Affects all users in production. Revenue impact. Reported via support.,P1-Critical,support
+Coupon code not applied when cart updated,Happens intermittently on certain browsers. Seen on Safari.,P2-Major,support
+Add dark mode preference,"Cosmetic issue, low impact. Seen on Safari.",P3-Minor,support
+Rename 'Submit' button to 'Save',Small text change requested by marketing. ,P3-Minor,support
+Add tooltip to export button,Small text change requested by marketing. ,P3-Minor,support
+Filter by price resets when changing page,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Search results slow on product listing,Noticed in staging and production. Reported via support.,P2-Major,support
+Database connection pool exhausted in production,Security risk; needs immediate fix. Found in QA.,P1-Critical,support
+Checkout fails with 500 error for all customers,Affects all users in production. Revenue impact. ,P1-Critical,support
+Add tooltip to export button,Small text change requested by marketing. Seen on Safari.,P3-Minor,support
+Site down: homepage returns 502,Reported by many customers; no workaround. Seen on Chrome.,P1-Critical,support
+Add tooltip to export button,"Cosmetic issue, low impact. Seen on Safari.",P3-Minor,support
+Site down: homepage returns 502,Security risk; needs immediate fix. ,P1-Critical,support
+Add tooltip to export button,Small text change requested by marketing. Found in QA.,P3-Minor,support
+Profile page shows wrong time zone,Happens intermittently on certain browsers. Seen on Chrome.,P2-Major,support
+Add tooltip to export button,Nice to have improvement. Seen on Safari.,P3-Minor,support
+Rename 'Submit' button to 'Save',"Cosmetic issue, low impact. ",P3-Minor,support
+Add dark mode preference,"Cosmetic issue, low impact. Seen on Chrome.",P3-Minor,support
+Email confirmation delayed by several minutes,Some users affected; workaround exists. Seen on Safari.,P2-Major,support
+Payment gateway timeout blocks orders,Reported by many customers; no workaround. ,P1-Critical,support
+Improve wording of empty cart message,Small text change requested by marketing. Seen on Safari.,P3-Minor,support
+Checkout fails with 500 error for all customers,Security risk; needs immediate fix. ,P1-Critical,support
+Update copyright year in footer,"Cosmetic issue, low impact. Seen on Safari.",P3-Minor,support
+Rename 'Submit' button to 'Save',"Cosmetic issue, low impact. Found in QA.",P3-Minor,support
+Profile page shows wrong time zone,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Checkout fails with 500 error for all customers,Security risk; needs immediate fix. Seen on Chrome.,P1-Critical,support
+Database connection pool exhausted in production,Affects all users in production. Revenue impact. ,P1-Critical,support
+Checkout fails with 500 error for all customers,Security risk; needs immediate fix. Seen on Safari.,P1-Critical,support
+Customer data visible to other accounts,Affects all users in production. Revenue impact. Found in QA.,P1-Critical,support
+Email confirmation delayed by several minutes,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Profile page shows wrong time zone,Some users affected; workaround exists. Seen on Chrome.,P2-Major,support
+Mobile menu does not close after tapping link,Noticed in staging and production. ,P2-Major,support
+Profile page shows wrong time zone,Happens intermittently on certain browsers. Seen on Chrome.,P2-Major,support
+Search results slow on product listing,Some users affected; workaround exists. ,P2-Major,support
+Password reset emails expose tokens in URL,Reported by many customers; no workaround. Reported via support.,P1-Critical,support
+Search results slow on product listing,Happens intermittently on certain browsers. ,P2-Major,support
+Update copyright year in footer,"Cosmetic issue, low impact. Reported via support.",P3-Minor,support
+Align icons on settings page,Small text change requested by marketing. Reported via support.,P3-Minor,support
+Cart total rounding wrong for some currencies,Noticed in staging and production. Seen on Chrome.,P2-Major,support
+Add tooltip to export button,Nice to have improvement. ,P3-Minor,support
+Filter by price resets when changing page,Some users affected; workaround exists. Seen on Safari.,P2-Major,support
+Add dark mode preference,Small text change requested by marketing. Seen on Safari.,P3-Minor,support
+Add dark mode preference,Nice to have improvement. Found in QA.,P3-Minor,support
+Add tooltip to export button,"Cosmetic issue, low impact. Seen on Chrome.",P3-Minor,support
+Improve wording of empty cart message,"Cosmetic issue, low impact. Seen on Safari.",P3-Minor,support
+Customer data visible to other accounts,Security risk; needs immediate fix. Seen on Chrome.,P1-Critical,support
+Typo on the about page,Nice to have improvement. Seen on Safari.,P3-Minor,support
+Footer link colour slightly off brand,Nice to have improvement. Reported via support.,P3-Minor,support
+Orders not saved after payment,Affects all users in production. Revenue impact. Seen on Safari.,P1-Critical,support
+Database connection pool exhausted in production,Affects all users in production. Revenue impact. Found in QA.,P1-Critical,support
+Password reset emails expose tokens in URL,Reported by many customers; no workaround. Found in QA.,P1-Critical,support
+Orders not saved after payment,Affects all users in production. Revenue impact. Seen on Safari.,P1-Critical,support
+Password reset emails expose tokens in URL,Reported by many customers; no workaround. Seen on Chrome.,P1-Critical,support
+Image upload fails for PNG over 5 MB,Noticed in staging and production. Seen on Chrome.,P2-Major,support
+Database connection pool exhausted in production,Reported by many customers; no workaround. Reported via support.,P1-Critical,support
+Payment gateway timeout blocks orders,Security risk; needs immediate fix. Seen on Chrome.,P1-Critical,support
+Mobile menu does not close after tapping link,Some users affected; workaround exists. Found in QA.,P2-Major,support
+Footer link colour slightly off brand,Small text change requested by marketing. Reported via support.,P3-Minor,support
+Profile page shows wrong time zone,Noticed in staging and production. ,P2-Major,support
+Add dark mode preference,"Cosmetic issue, low impact. Seen on Safari.",P3-Minor,support

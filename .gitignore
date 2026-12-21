@@ -20,3 +20,13 @@ venv/
 # Windows system files and course brief (not my work)
 desktop.ini
 NLP1_ProjectDescription.pdf
+
+# Workspace-specific settings and models trained on a company's own data
+SmartIssue/workspace.json
+SmartIssue/models/custom_model_bundle.joblib
+
+# Old screenshot versions (kept locally only)
+screenshots/older-versions/
+
+# Keep the small synthetic sample used by "Train on your data"
+!SmartIssue/sample_data/webshop_issues_sample.csv
